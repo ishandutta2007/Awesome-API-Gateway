@@ -1010,6 +1010,7 @@ Important capabilities include:
 | [LLM Gateway](https://github.com/berriai/litellm)            | Unified model API             |
 
 | [Helicone](https://github.com/Helicone/helicone)             | LLM observability / gateway   |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel)                          | Self-hosted AI API gateway / token relay |
 
 
 
